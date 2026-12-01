@@ -3,7 +3,7 @@ Yay!
 Random text added here
 This is my second change!
 
-This is my first change on GitHub.
+I changed this line on GitHub.
 
 Welcome to the rest of your life!
 Awesomeness begins now.
